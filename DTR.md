@@ -1,5 +1,3 @@
-# DTR
-
 Project: Stretch Project
 Group Member Names: Nadia Naji, Joshua Horner, Anthony Iacono, Natalia Zamboni Vergara
 
@@ -33,7 +31,7 @@ Group Member Names: Nadia Naji, Joshua Horner, Anthony Iacono, Natalia Zamboni V
 
 ### Workload Expectations (What features do we each want to work on?): 
 
-* 
+* TBD
 
 ### Workflow Expectations (Git workflow/Tools/Code Review/Reviewing Pull Requests/Debugging and Problem-solving Techniques):
 
