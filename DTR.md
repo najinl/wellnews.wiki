@@ -1,4 +1,5 @@
 Project: Stretch Project
+
 Group Member Names: Nadia Naji, Joshua Horner, Anthony Iacono, Natalia Zamboni Vergara
 
 ### Goals and Expectations for the Project (What does each group member hope to get out of this project? What do we want to achieve as a team? How will we know that we're successful?):
