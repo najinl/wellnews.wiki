@@ -41,7 +41,7 @@ Group Member Names: Nadia Naji, Joshua Horner, Anthony Iacono, Natalia Zamboni V
 * Atomic commits.
 * Follow naming conventions.
 * Brach naming: refactor/branch-name bugfix/branch-name feature/branch-name styles/brach-name 
-* Pull Requests: use template, stay within scope, frequent communication around merge conflicts, timely code reviews and implementing feedback to ensure timely merging to main.
+* Pull Requests: use template, stay within scope, frequent communication around merge conflicts, timely code reviews and implementing feedback to ensure timely merging to main. Two team members, other than the one submitting the PR, should review the PR before merging.
 * Install linter from the beginning. 
 
 ### Pomodoro Break Schedule: 
