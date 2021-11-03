@@ -44,6 +44,7 @@ Group Member Names: Nadia Naji, Joshua Horner, Anthony Iacono, Natalia Zamboni V
 * Pull Requests: use template, stay within scope, frequent communication around merge conflicts, timely code reviews and implementing feedback to ensure timely merging to main. Two team members, other than the one submitting the PR, should review the PR before merging.
 * Install linter from the beginning. 
 * Anytime group members are working together on something, send a short message to the group on Slack describing the focus of the work and inviting the rest of the group to join if they’d like.
+* PR reviewers should leave comments and suggestions in their reviews, but they may also directly commit and push changes to the PR branch after getting the ok from the PR originator.
 
 ### Pomodoro Break Schedule: 
 
